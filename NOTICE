@@ -1,0 +1,38 @@
+exsimd
+Copyright 2026 m-creations GmbH
+
+exsimd is published under the GNU Affero General Public License,
+version 3 or later; its text is in LICENCE. m-creations GmbH also
+offers it under commercial licences.
+
+This product includes the following third-party material:
+
+- The element table of HL7 FHIR release 4 in src/model-r4.lisp, made by
+  script/generate-model.lisp from the package hl7.fhir.r4.core 4.0.1,
+  https://packages.fhir.org.
+  Creative Commons "No Rights Reserved" (CC0), see
+  https://hl7.org/fhir/R4/license.html; text in LICENCES/CC0-1.0.txt.
+
+- Example resources of HL7 FHIR release 4 in both published forms, in
+  test/data/corpus/spec/, from https://hl7.org/fhir/R4/, unmodified.
+  CC0, as above.
+
+- Example resources of the HL7 FHIR US Core Implementation Guide 6.1.0
+  in test/data/corpus/uscore/, from the package hl7.fhir.us.core 6.1.0,
+  unmodified. CC0 1.0.
+
+- Resources in test/data/corpus/isik/, written by m-creations GmbH to
+  meet the assertions of the ISiK test suite, with identifiers, example
+  values and two terminology resources taken over and changed from
+  that suite and from the examples of the ISiK basis module:
+  https://github.com/gematik/isik-testsuite (version 3.0.5) and
+  https://github.com/gematik/spec-ISiK-Basismodul (package
+  de.gematik.isik 5.1.3).
+  Copyright 2025-2026 gematik GmbH.
+  Apache License 2.0; its text is in LICENCES/Apache-2.0.txt.
+
+The files in test/data/gold/ are the conversions of this corpus to the
+other form, made by script/make-gold.sh with the HL7 FHIR validator,
+https://github.com/hapifhir/org.hl7.fhir.core (Apache License 2.0).
+The validator is fetched by script/fetch-corpus.sh and is not
+redistributed.
