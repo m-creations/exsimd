@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Bundle xmlns="http://hl7.org/fhir">
+  <id value="bundle-request-medsallergies"/>
+  <meta>
+    <tag>
+      <system value="http://terminology.hl7.org/CodeSystem/v3-ActReason"/>
+      <code value="HTEST"/>
+      <display value="test health data"/>
+    </tag>
+  </meta>
+  <type value="batch"/>
+  <entry>
+    <request>
+      <method value="GET"/>
+      <url value="/Patient/example"/>
+    </request>
+  </entry>
+  <entry>
+    <request>
+      <method value="GET"/>
+      <url value="/MedicationStatement?patient=example&amp;_list=$current-medications"/>
+    </request>
+  </entry>
+  <entry>
+    <request>
+      <method value="GET"/>
+      <url value="/AllergyIntolerance?patient=example&amp;_list=$current-allergies"/>
+    </request>
+  </entry>
+  <entry>
+    <request>
+      <method value="GET"/>
+      <url value="/Condition?patient=example&amp;_list=$current-problems"/>
+    </request>
+  </entry>
+  <entry>
+    <request>
+      <method value="GET"/>
+      <url value="/MedicationStatement?patient=example&amp;notgiven:not=true"/>
+    </request>
+  </entry>
+</Bundle>

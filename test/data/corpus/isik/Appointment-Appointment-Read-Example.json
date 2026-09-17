@@ -1,0 +1,30 @@
+{
+  "resourceType": "Appointment",
+  "id": "Appointment-Read-Example",
+  "status": "fulfilled",
+  "description": "Aufnahmetermin Allgemeine Chirurgie",
+  "start": "2026-01-06T08:00:00+01:00",
+  "end": "2026-01-06T09:00:00+01:00",
+  "participant": [
+    {
+      "actor": {
+        "reference": "Patient/Account-Read-Patient-Example"
+      },
+      "status": "accepted"
+    },
+    {
+      "actor": {
+        "reference": "Practitioner/Practitioner-Read-Example"
+      },
+      "status": "accepted"
+    }
+  ],
+  "meta": {
+    "tag": [
+      {
+        "system": "http://fhir.de/CodeSystem/common-meta-tag-de",
+        "code": "external"
+      }
+    ]
+  }
+}

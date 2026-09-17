@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Patient xmlns="http://hl7.org/fhir">
+  <id value="Patient-Delete-Example"/>
+  <meta>
+    <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKPatient"/>
+    <tag>
+      <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+      <code value="external"/>
+    </tag>
+  </meta>
+  <identifier>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="MR"/>
+      </coding>
+    </type>
+    <system value="http://testkrankenhaus.de/fhir/sid/Patient"/>
+    <value value="IdentifierValuepatient-delete"/>
+  </identifier>
+  <active value="true"/>
+  <name>
+    <use value="official"/>
+    <family value="Loeschkandidat">
+      <extension url="http://hl7.org/fhir/StructureDefinition/humanname-own-name">
+        <valueString value="Loeschkandidat"/>
+      </extension>
+    </family>
+    <given value="Lars"/>
+  </name>
+  <gender value="male"/>
+  <birthDate value="1980-01-01"/>
+</Patient>

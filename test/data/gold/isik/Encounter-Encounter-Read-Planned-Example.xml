@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Encounter xmlns="http://hl7.org/fhir">
+  <id value="Encounter-Read-Planned-Example"/>
+  <meta>
+    <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKKontaktGesundheitseinrichtung"/>
+    <tag>
+      <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+      <code value="external"/>
+    </tag>
+  </meta>
+  <extension url="http://fhir.de/StructureDefinition/Aufnahmegrund">
+    <extension url="ErsteUndZweiteStelle">
+      <valueCoding>
+        <system value="http://fhir.de/CodeSystem/dkgev/AufnahmegrundErsteUndZweiteStelle"/>
+        <code value="01"/>
+        <display value="Krankenhausbehandlung, vollstationär"/>
+      </valueCoding>
+    </extension>
+  </extension>
+  <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-Encounter.plannedStartDate">
+    <valueDateTime value="2026-02-12"/>
+  </extension>
+  <identifier>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="VN"/>
+      </coding>
+    </type>
+    <system value="https://test.krankenhaus.de/fhir/sid/fallnr"/>
+    <value value="0123456789"/>
+  </identifier>
+  <status value="planned"/>
+  <class>
+    <system value="http://terminology.hl7.org/CodeSystem/v3-ActCode"/>
+    <code value="IMP"/>
+    <display value="inpatient encounter"/>
+  </class>
+  <type>
+    <coding>
+      <system value="http://fhir.de/CodeSystem/Kontaktebene"/>
+      <code value="abteilungskontakt"/>
+      <display value="Abteilungskontakt"/>
+    </coding>
+  </type>
+  <type>
+    <coding>
+      <system value="http://fhir.de/CodeSystem/kontaktart-de"/>
+      <code value="normalstationaer"/>
+      <display value="Normalstationär"/>
+    </coding>
+  </type>
+  <serviceType>
+    <coding>
+      <system value="http://fhir.de/CodeSystem/dkgev/Fachabteilungsschluessel"/>
+      <code value="1500"/>
+      <display value="Allgemeine Chirurgie"/>
+    </coding>
+  </serviceType>
+  <subject>
+    <reference value="Patient/Patient-Read-Example"/>
+  </subject>
+  <hospitalization>
+    <admitSource>
+      <coding>
+        <system value="http://fhir.de/CodeSystem/dgkev/Aufnahmeanlass"/>
+        <code value="E"/>
+        <display value="Einweisung durch einen Arzt"/>
+      </coding>
+    </admitSource>
+  </hospitalization>
+  <location>
+    <location>
+      <display value="Surgery Department"/>
+    </location>
+    <status value="planned"/>
+  </location>
+  <serviceProvider>
+    <identifier>
+      <system value="https://gematik.de/fhir/sid/telematik-id"/>
+      <value value="123456789"/>
+    </identifier>
+    <display value="Hospital"/>
+  </serviceProvider>
+</Encounter>

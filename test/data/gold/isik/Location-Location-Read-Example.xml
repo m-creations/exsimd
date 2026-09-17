@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Location xmlns="http://hl7.org/fhir">
+  <id value="Location-Read-Example"/>
+  <meta>
+    <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKStandort"/>
+    <tag>
+      <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+      <code value="external"/>
+    </tag>
+  </meta>
+  <identifier>
+    <system value="http://fhir.de/sid/dkgev/standortnummer"/>
+    <value value="123456"/>
+  </identifier>
+  <status value="active"/>
+  <name value="Station A"/>
+  <mode value="instance"/>
+  <type>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/v3-RoleCode"/>
+      <code value="LOCHFID"/>
+      <display value="Location Healthcare Facility ID"/>
+    </coding>
+  </type>
+  <address>
+    <line value="Krankenhausstraße 123"/>
+    <city value="Musterstadt"/>
+    <postalCode value="10827"/>
+    <country value="DE"/>
+  </address>
+  <physicalType>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/location-physical-type"/>
+      <code value="wa"/>
+      <display value="Ward"/>
+    </coding>
+  </physicalType>
+  <position>
+    <longitude value="13.405"/>
+    <latitude value="52.52"/>
+  </position>
+  <managingOrganization>
+    <reference value="Organization/Organization-Read-Example"/>
+  </managingOrganization>
+  <hoursOfOperation>
+    <daysOfWeek value="mon"/>
+    <allDay value="true"/>
+  </hoursOfOperation>
+  <hoursOfOperation>
+    <daysOfWeek value="tue"/>
+    <allDay value="true"/>
+  </hoursOfOperation>
+  <hoursOfOperation>
+    <daysOfWeek value="wed"/>
+    <allDay value="true"/>
+  </hoursOfOperation>
+  <hoursOfOperation>
+    <daysOfWeek value="thu"/>
+    <allDay value="true"/>
+  </hoursOfOperation>
+  <hoursOfOperation>
+    <daysOfWeek value="fri"/>
+    <allDay value="true"/>
+  </hoursOfOperation>
+  <hoursOfOperation>
+    <daysOfWeek value="sat"/>
+    <allDay value="false"/>
+    <openingTime value="08:00:00"/>
+    <closingTime value="13:00:00"/>
+  </hoursOfOperation>
+</Location>

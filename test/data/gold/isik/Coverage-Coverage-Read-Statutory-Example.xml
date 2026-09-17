@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Coverage xmlns="http://hl7.org/fhir">
+  <id value="Coverage-Read-Statutory-Example"/>
+  <meta>
+    <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKVersicherungsverhaeltnisGesetzlich"/>
+    <tag>
+      <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+      <code value="external"/>
+    </tag>
+  </meta>
+  <status value="active"/>
+  <type>
+    <coding>
+      <system value="http://fhir.de/CodeSystem/versicherungsart-de-basis"/>
+      <code value="GKV"/>
+      <display value="gesetzliche Krankenversicherung"/>
+    </coding>
+  </type>
+  <subscriber>
+    <reference value="RelatedPerson/RelatedPerson-Read-Example"/>
+    <identifier>
+      <type>
+        <coding>
+          <system value="http://fhir.de/CodeSystem/identifier-type-de-basis"/>
+          <code value="KVZ10"/>
+        </coding>
+      </type>
+      <system value="http://fhir.de/sid/gkv/kvid-10"/>
+      <value value="A123456789"/>
+    </identifier>
+    <display value="Maxine Mustermann"/>
+  </subscriber>
+  <beneficiary>
+    <reference value="Patient/Patient-Read-Example"/>
+  </beneficiary>
+  <payor>
+    <identifier>
+      <type>
+        <coding>
+          <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+          <code value="XX"/>
+        </coding>
+      </type>
+      <system value="http://fhir.de/sid/arge-ik/iknr"/>
+      <value value="108018007"/>
+    </identifier>
+    <display value="AOK Baden-Württemberg"/>
+  </payor>
+</Coverage>

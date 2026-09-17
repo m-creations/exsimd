@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Patient xmlns="http://hl7.org/fhir">
+  <id value="Account-Read-Patient-Example"/>
+  <meta>
+    <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKPatient"/>
+    <tag>
+      <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+      <code value="external"/>
+    </tag>
+  </meta>
+  <identifier>
+    <type>
+      <coding>
+        <system value="http://fhir.de/CodeSystem/identifier-type-de-basis"/>
+        <code value="KVZ10"/>
+      </coding>
+    </type>
+    <system value="http://fhir.de/sid/gkv/kvid-10"/>
+    <value value="K220635158"/>
+  </identifier>
+  <identifier>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="MR"/>
+      </coding>
+    </type>
+    <system value="http://testkrankenhaus.de/fhir/sid/Patient"/>
+    <value value="IdentifierValueaccount-read-patient"/>
+  </identifier>
+  <active value="true"/>
+  <name>
+    <use value="official"/>
+    <family value="Abrechnungsfall">
+      <extension url="http://hl7.org/fhir/StructureDefinition/humanname-own-name">
+        <valueString value="Abrechnungsfall"/>
+      </extension>
+    </family>
+    <given value="Anna"/>
+  </name>
+  <gender value="female"/>
+  <birthDate value="1970-03-04"/>
+</Patient>

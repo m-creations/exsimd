@@ -1,0 +1,34 @@
+{
+  "resourceType": "Coverage",
+  "id": "Coverage-Read-Private-Example",
+  "status": "active",
+  "type": {
+    "coding": [
+      {
+        "system": "http://fhir.de/CodeSystem/versicherungsart-de-basis",
+        "code": "SEL",
+        "display": "Selbstzahler"
+      }
+    ]
+  },
+  "beneficiary": {
+    "reference": "Patient/Patient-Read-Example"
+  },
+  "payor": [
+    {
+      "reference": "Patient/Patient-Read-Example",
+      "display": "Graf von und zu Mustermann"
+    }
+  ],
+  "meta": {
+    "profile": [
+      "https://gematik.de/fhir/isik/StructureDefinition/ISiKVersicherungsverhaeltnisSelbstzahler"
+    ],
+    "tag": [
+      {
+        "system": "http://fhir.de/CodeSystem/common-meta-tag-de",
+        "code": "external"
+      }
+    ]
+  }
+}

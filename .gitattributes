@@ -1,0 +1,2 @@
+# The corpus and the gold standard are data: git must not touch a byte.
+test/data/** -text

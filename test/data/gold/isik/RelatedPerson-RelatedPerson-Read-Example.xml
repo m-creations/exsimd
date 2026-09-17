@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<RelatedPerson xmlns="http://hl7.org/fhir">
+  <id value="RelatedPerson-Read-Example"/>
+  <meta>
+    <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKAngehoeriger"/>
+    <tag>
+      <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+      <code value="external"/>
+    </tag>
+  </meta>
+  <identifier>
+    <type>
+      <coding>
+        <system value="http://fhir.de/CodeSystem/identifier-type-de-basis"/>
+        <code value="KVZ10"/>
+      </coding>
+    </type>
+    <system value="http://fhir.de/sid/gkv/kvid-10"/>
+    <value value="A123456789"/>
+  </identifier>
+  <active value="true"/>
+  <patient>
+    <reference value="Patient/Patient-Read-Example"/>
+  </patient>
+  <relationship>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/v3-RoleCode"/>
+      <code value="DAUC"/>
+      <display value="daughter of user of care"/>
+    </coding>
+  </relationship>
+  <name>
+    <use value="official"/>
+    <family value="Mustermann">
+      <extension url="http://hl7.org/fhir/StructureDefinition/humanname-own-name">
+        <valueString value="Mustermann"/>
+      </extension>
+    </family>
+    <given value="Maxine"/>
+  </name>
+  <telecom>
+    <system value="phone"/>
+    <value value="030 1234567"/>
+  </telecom>
+  <address>
+    <type value="both"/>
+    <line value="Unter den Linden 3">
+      <extension url="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-streetName">
+        <valueString value="Unter den Linden"/>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-houseNumber">
+        <valueString value="3"/>
+      </extension>
+    </line>
+    <city value="Berlin"/>
+    <postalCode value="13187"/>
+    <country value="DE"/>
+  </address>
+</RelatedPerson>

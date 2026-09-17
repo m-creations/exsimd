@@ -1,0 +1,1910 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Bundle xmlns="http://hl7.org/fhir">
+  <type value="transaction"/>
+  <entry>
+    <resource>
+      <Patient>
+        <id value="Patient-Read-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKPatient"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <identifier>
+          <type>
+            <coding>
+              <system value="http://fhir.de/CodeSystem/identifier-type-de-basis"/>
+              <code value="KVZ10"/>
+            </coding>
+          </type>
+          <system value="http://fhir.de/sid/gkv/kvid-10"/>
+          <value value="X485231029"/>
+        </identifier>
+        <identifier>
+          <type>
+            <coding>
+              <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+              <code value="MR"/>
+            </coding>
+          </type>
+          <system value="http://testkrankenhaus.de/fhir/sid/Patient"/>
+          <value value="IdentifierValuepatient-read"/>
+        </identifier>
+        <active value="true"/>
+        <name>
+          <use value="official"/>
+          <family value="Graf von und zu Mustermann">
+            <extension url="http://fhir.de/StructureDefinition/humanname-namenszusatz">
+              <valueString value="Graf"/>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/humanname-own-name">
+              <valueString value="Mustermann"/>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/humanname-own-prefix">
+              <valueString value="von und zu"/>
+            </extension>
+          </family>
+          <given value="Max"/>
+          <prefix value="Prof.">
+            <extension url="http://hl7.org/fhir/StructureDefinition/iso21090-EN-qualifier">
+              <valueCode value="AC"/>
+            </extension>
+          </prefix>
+        </name>
+        <telecom>
+          <system value="phone"/>
+          <value value="030 1234567"/>
+          <use value="home"/>
+        </telecom>
+        <gender value="male"/>
+        <birthDate value="1968-05-12"/>
+        <address>
+          <extension url="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-precinct">
+            <valueString value="Mitte"/>
+          </extension>
+          <type value="both"/>
+          <line value="Unter den Linden 3">
+            <extension url="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-streetName">
+              <valueString value="Unter den Linden"/>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-houseNumber">
+              <valueString value="3"/>
+            </extension>
+          </line>
+          <line value="1. Etage Hinterhaus">
+            <extension url="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-additionalLocator">
+              <valueString value="1. Etage Hinterhaus"/>
+            </extension>
+          </line>
+          <line value="Mitte"/>
+          <city value="Berlin"/>
+          <postalCode value="10117"/>
+          <country value="DE"/>
+        </address>
+        <address>
+          <type value="postal"/>
+          <line value="Postfach 4711">
+            <extension url="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-postBox">
+              <valueString value="Postfach 4711"/>
+            </extension>
+          </line>
+          <city value="Berlin"/>
+          <postalCode value="10117"/>
+          <country value="DE"/>
+        </address>
+      </Patient>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Patient"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Patient>
+        <id value="Patient-Read-Extended-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKPatient"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <identifier>
+          <type>
+            <coding>
+              <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+              <code value="MR"/>
+            </coding>
+          </type>
+          <system value="http://testkrankenhaus.de/fhir/sid/Patient"/>
+          <value value="IdentifierValuepatient-read-extended"/>
+        </identifier>
+        <active value="true"/>
+        <name>
+          <use value="official"/>
+          <family value="Gräfin Müßtermánn">
+            <extension url="http://fhir.de/StructureDefinition/humanname-namenszusatz">
+              <valueString value="Gräfin"/>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/humanname-own-name">
+              <valueString value="Müßtermánn"/>
+            </extension>
+          </family>
+          <given value="Miléna,Marçya"/>
+          <prefix value="Dr.">
+            <extension url="http://hl7.org/fhir/StructureDefinition/iso21090-EN-qualifier">
+              <valueCode value="AC"/>
+            </extension>
+          </prefix>
+        </name>
+        <telecom>
+          <system value="phone"/>
+          <value value="201-867-5310"/>
+          <use value="mobile"/>
+        </telecom>
+        <gender value="other">
+          <extension url="http://fhir.de/StructureDefinition/gender-amtlich-de">
+            <valueCoding>
+              <system value="http://fhir.de/CodeSystem/gender-amtlich-de"/>
+              <code value="D"/>
+              <display value="divers"/>
+            </valueCoding>
+          </extension>
+        </gender>
+        <birthDate value="1955-06-20"/>
+        <link>
+          <other>
+            <reference value="Patient/Patient-See-Also-Example"/>
+          </other>
+          <type value="seealso"/>
+        </link>
+      </Patient>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Patient"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Patient>
+        <id value="Patient-See-Also-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKPatient"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <identifier>
+          <type>
+            <coding>
+              <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+              <code value="MR"/>
+            </coding>
+          </type>
+          <system value="http://testkrankenhaus.de/fhir/sid/Patient"/>
+          <value value="IdentifierValuepatient-see-also"/>
+        </identifier>
+        <active value="true"/>
+        <name>
+          <use value="official"/>
+          <family value="Müßtermánn">
+            <extension url="http://hl7.org/fhir/StructureDefinition/humanname-own-name">
+              <valueString value="Müßtermánn"/>
+            </extension>
+          </family>
+          <given value="Miléna"/>
+        </name>
+        <gender value="female"/>
+        <birthDate value="1955-06-20"/>
+      </Patient>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Patient"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Patient>
+        <id value="Account-Read-Patient-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKPatient"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <identifier>
+          <type>
+            <coding>
+              <system value="http://fhir.de/CodeSystem/identifier-type-de-basis"/>
+              <code value="KVZ10"/>
+            </coding>
+          </type>
+          <system value="http://fhir.de/sid/gkv/kvid-10"/>
+          <value value="K220635158"/>
+        </identifier>
+        <identifier>
+          <type>
+            <coding>
+              <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+              <code value="MR"/>
+            </coding>
+          </type>
+          <system value="http://testkrankenhaus.de/fhir/sid/Patient"/>
+          <value value="IdentifierValueaccount-read-patient"/>
+        </identifier>
+        <active value="true"/>
+        <name>
+          <use value="official"/>
+          <family value="Abrechnungsfall">
+            <extension url="http://hl7.org/fhir/StructureDefinition/humanname-own-name">
+              <valueString value="Abrechnungsfall"/>
+            </extension>
+          </family>
+          <given value="Anna"/>
+        </name>
+        <gender value="female"/>
+        <birthDate value="1970-03-04"/>
+      </Patient>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Patient"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Patient>
+        <id value="Patient-Delete-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKPatient"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <identifier>
+          <type>
+            <coding>
+              <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+              <code value="MR"/>
+            </coding>
+          </type>
+          <system value="http://testkrankenhaus.de/fhir/sid/Patient"/>
+          <value value="IdentifierValuepatient-delete"/>
+        </identifier>
+        <active value="true"/>
+        <name>
+          <use value="official"/>
+          <family value="Loeschkandidat">
+            <extension url="http://hl7.org/fhir/StructureDefinition/humanname-own-name">
+              <valueString value="Loeschkandidat"/>
+            </extension>
+          </family>
+          <given value="Lars"/>
+        </name>
+        <gender value="male"/>
+        <birthDate value="1980-01-01"/>
+      </Patient>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Patient"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Patient>
+        <id value="Patient-Update-Cancellation-Active-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKPatient"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <identifier>
+          <type>
+            <coding>
+              <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+              <code value="MR"/>
+            </coding>
+          </type>
+          <system value="http://isiktest.gematik.de/fhir/sid/Patient"/>
+          <value value="IdentifierPatientUpdateCancellation"/>
+        </identifier>
+        <active value="true"/>
+        <name>
+          <use value="official"/>
+          <family value="Storno-Update-Mustermann">
+            <extension url="http://hl7.org/fhir/StructureDefinition/humanname-own-name">
+              <valueString value="Storno-Update-Mustermann"/>
+            </extension>
+          </family>
+          <given value="Max"/>
+        </name>
+        <gender value="male"/>
+        <birthDate value="1968-05-13"/>
+      </Patient>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Patient"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Organization>
+        <id value="Organization-Read-Parent-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKOrganisation"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <identifier>
+          <system value="https://gematik.de/fhir/sid/telematik-id"/>
+          <value value="9876543210"/>
+        </identifier>
+        <active value="true"/>
+        <name value="Klinikverbund Entenhausen"/>
+      </Organization>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Organization"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Organization>
+        <id value="Organization-Read-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKOrganisation"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <identifier>
+          <system value="http://fhir.de/sid/arge-ik/iknr"/>
+          <value value="260120196"/>
+        </identifier>
+        <identifier>
+          <system value="https://fhir.kbv.de/NamingSystem/KBV_NS_Base_BSNR"/>
+          <value value="345678975"/>
+        </identifier>
+        <identifier>
+          <system value="https://gematik.de/fhir/sid/telematik-id"/>
+          <value value="1234567890"/>
+        </identifier>
+        <identifier>
+          <type>
+            <coding>
+              <system value="http://snomed.info/sct"/>
+              <version value="http://snomed.info/sct/11000274103/version/20251115"/>
+              <code value="225746001"/>
+              <display value="Organisationseinheit"/>
+            </coding>
+          </type>
+          <system value="https://fhir.krankenhaus.example/sid/OrgaID"/>
+          <value value="123456"/>
+        </identifier>
+        <active value="true"/>
+        <type>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/organization-type"/>
+            <code value="edu"/>
+            <display value="Educational Institute"/>
+          </coding>
+        </type>
+        <name value="Uniklinik Entenhausen"/>
+        <alias value="UKE"/>
+        <telecom>
+          <system value="phone"/>
+          <value value="+49 123 4567890"/>
+        </telecom>
+        <address>
+          <type value="postal"/>
+          <line value="Hauptstraße 12">
+            <extension url="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-postBox">
+              <valueString value="Hauptstraße 12"/>
+            </extension>
+          </line>
+          <city value="Berlin"/>
+          <postalCode value="10827"/>
+          <country value="DE"/>
+        </address>
+        <address>
+          <type value="physical"/>
+          <line value="Hauptstraße 14">
+            <extension url="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-streetName">
+              <valueString value="Hauptstraße"/>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-houseNumber">
+              <valueString value="14"/>
+            </extension>
+          </line>
+          <city value="Berlin"/>
+          <postalCode value="10827"/>
+          <country value="DE"/>
+        </address>
+        <partOf>
+          <reference value="Organization/Organization-Read-Parent-Example"/>
+        </partOf>
+        <contact>
+          <purpose>
+            <coding>
+              <system value="http://terminology.hl7.org/CodeSystem/contactentity-type"/>
+              <code value="BILL"/>
+              <display value="Billing"/>
+            </coding>
+          </purpose>
+          <name>
+            <use value="official"/>
+            <family value="Mustermann"/>
+            <given value="Max"/>
+            <prefix value="Dr."/>
+          </name>
+          <telecom>
+            <system value="phone"/>
+            <value value="+49 987 6543210"/>
+          </telecom>
+        </contact>
+      </Organization>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Organization"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Location>
+        <id value="Location-Read-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKStandort"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <identifier>
+          <system value="http://fhir.de/sid/dkgev/standortnummer"/>
+          <value value="123456"/>
+        </identifier>
+        <status value="active"/>
+        <name value="Station A"/>
+        <mode value="instance"/>
+        <type>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/v3-RoleCode"/>
+            <code value="LOCHFID"/>
+            <display value="Location Healthcare Facility ID"/>
+          </coding>
+        </type>
+        <address>
+          <line value="Krankenhausstraße 123"/>
+          <city value="Musterstadt"/>
+          <postalCode value="10827"/>
+          <country value="DE"/>
+        </address>
+        <physicalType>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/location-physical-type"/>
+            <code value="wa"/>
+            <display value="Ward"/>
+          </coding>
+        </physicalType>
+        <position>
+          <longitude value="13.405"/>
+          <latitude value="52.52"/>
+        </position>
+        <managingOrganization>
+          <reference value="Organization/Organization-Read-Example"/>
+        </managingOrganization>
+        <hoursOfOperation>
+          <daysOfWeek value="mon"/>
+          <allDay value="true"/>
+        </hoursOfOperation>
+        <hoursOfOperation>
+          <daysOfWeek value="tue"/>
+          <allDay value="true"/>
+        </hoursOfOperation>
+        <hoursOfOperation>
+          <daysOfWeek value="wed"/>
+          <allDay value="true"/>
+        </hoursOfOperation>
+        <hoursOfOperation>
+          <daysOfWeek value="thu"/>
+          <allDay value="true"/>
+        </hoursOfOperation>
+        <hoursOfOperation>
+          <daysOfWeek value="fri"/>
+          <allDay value="true"/>
+        </hoursOfOperation>
+        <hoursOfOperation>
+          <daysOfWeek value="sat"/>
+          <allDay value="false"/>
+          <openingTime value="08:00:00"/>
+          <closingTime value="13:00:00"/>
+        </hoursOfOperation>
+      </Location>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Location"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Location>
+        <id value="Location-Room-Read-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKStandortRaum"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <identifier>
+          <system value="https://test.krankenhaus.de/fhir/sid/zimmerId"/>
+          <value value="Z001"/>
+        </identifier>
+        <status value="active"/>
+        <operationalStatus>
+          <system value="http://terminology.hl7.org/CodeSystem/v2-0116"/>
+          <code value="O"/>
+          <display value="Occupied"/>
+        </operationalStatus>
+        <name value="Z001"/>
+        <mode value="instance"/>
+        <physicalType>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/location-physical-type"/>
+            <code value="ro"/>
+            <display value="Room"/>
+          </coding>
+        </physicalType>
+        <managingOrganization>
+          <reference value="Organization/Organization-Read-Example"/>
+        </managingOrganization>
+        <partOf>
+          <reference value="Location/Location-Read-Example"/>
+        </partOf>
+      </Location>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Location"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Location>
+        <id value="Location-Bed-Placement-Read-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKStandortBettenstellplatz"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <identifier>
+          <system value="https://test.krankenhaus.de/fhir/sid/bettenstellplatzId"/>
+          <value value="B022"/>
+        </identifier>
+        <status value="active"/>
+        <operationalStatus>
+          <system value="http://terminology.hl7.org/CodeSystem/v2-0116"/>
+          <code value="O"/>
+          <display value="Occupied"/>
+        </operationalStatus>
+        <name value="B022"/>
+        <mode value="instance"/>
+        <physicalType>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/location-physical-type"/>
+            <code value="bd"/>
+            <display value="Bed"/>
+          </coding>
+        </physicalType>
+        <managingOrganization>
+          <reference value="Organization/Organization-Read-Example"/>
+        </managingOrganization>
+        <partOf>
+          <reference value="Location/Location-Room-Read-Example"/>
+        </partOf>
+      </Location>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Location"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Practitioner>
+        <id value="Practitioner-Read-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKPersonImGesundheitsberuf"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <identifier>
+          <type>
+            <coding>
+              <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+              <code value="LANR"/>
+            </coding>
+          </type>
+          <system value="https://fhir.kbv.de/NamingSystem/KBV_NS_Base_ANR"/>
+          <value value="123456789"/>
+        </identifier>
+        <identifier>
+          <type>
+            <coding>
+              <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+              <code value="DN"/>
+            </coding>
+          </type>
+          <system value="http://fhir.de/sid/bundesaerztekammer/efn"/>
+          <value value="123456789123456"/>
+        </identifier>
+        <identifier>
+          <system value="https://gematik.de/fhir/sid/telematik-id"/>
+          <value value="123456789"/>
+        </identifier>
+        <active value="true"/>
+        <name>
+          <use value="official"/>
+          <text value="Walter Musterarzt"/>
+          <family value="Musterarzt">
+            <extension url="http://hl7.org/fhir/StructureDefinition/humanname-own-name">
+              <valueString value="Musterarzt"/>
+            </extension>
+          </family>
+          <given value="Walter"/>
+        </name>
+        <telecom>
+          <system value="phone"/>
+          <value value="030 7654321"/>
+        </telecom>
+        <address>
+          <extension url="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-precinct">
+            <valueString value="Wilmersdorf"/>
+          </extension>
+          <type value="both"/>
+          <line value="Musterweg 13">
+            <extension url="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-streetName">
+              <valueString value="Musterweg"/>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-houseNumber">
+              <valueString value="13"/>
+            </extension>
+          </line>
+          <city value="Berlin"/>
+          <postalCode value="11111"/>
+          <country value="DE"/>
+        </address>
+        <gender value="male"/>
+      </Practitioner>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Practitioner"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <RelatedPerson>
+        <id value="RelatedPerson-Read-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKAngehoeriger"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <identifier>
+          <type>
+            <coding>
+              <system value="http://fhir.de/CodeSystem/identifier-type-de-basis"/>
+              <code value="KVZ10"/>
+            </coding>
+          </type>
+          <system value="http://fhir.de/sid/gkv/kvid-10"/>
+          <value value="A123456789"/>
+        </identifier>
+        <active value="true"/>
+        <patient>
+          <reference value="Patient/Patient-Read-Example"/>
+        </patient>
+        <relationship>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/v3-RoleCode"/>
+            <code value="DAUC"/>
+            <display value="daughter of user of care"/>
+          </coding>
+        </relationship>
+        <name>
+          <use value="official"/>
+          <family value="Mustermann">
+            <extension url="http://hl7.org/fhir/StructureDefinition/humanname-own-name">
+              <valueString value="Mustermann"/>
+            </extension>
+          </family>
+          <given value="Maxine"/>
+        </name>
+        <telecom>
+          <system value="phone"/>
+          <value value="030 1234567"/>
+        </telecom>
+        <address>
+          <type value="both"/>
+          <line value="Unter den Linden 3">
+            <extension url="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-streetName">
+              <valueString value="Unter den Linden"/>
+            </extension>
+            <extension url="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-houseNumber">
+              <valueString value="3"/>
+            </extension>
+          </line>
+          <city value="Berlin"/>
+          <postalCode value="13187"/>
+          <country value="DE"/>
+        </address>
+      </RelatedPerson>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="RelatedPerson"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Coverage>
+        <id value="Coverage-Read-Statutory-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKVersicherungsverhaeltnisGesetzlich"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <status value="active"/>
+        <type>
+          <coding>
+            <system value="http://fhir.de/CodeSystem/versicherungsart-de-basis"/>
+            <code value="GKV"/>
+            <display value="gesetzliche Krankenversicherung"/>
+          </coding>
+        </type>
+        <subscriber>
+          <reference value="RelatedPerson/RelatedPerson-Read-Example"/>
+          <identifier>
+            <type>
+              <coding>
+                <system value="http://fhir.de/CodeSystem/identifier-type-de-basis"/>
+                <code value="KVZ10"/>
+              </coding>
+            </type>
+            <system value="http://fhir.de/sid/gkv/kvid-10"/>
+            <value value="A123456789"/>
+          </identifier>
+          <display value="Maxine Mustermann"/>
+        </subscriber>
+        <beneficiary>
+          <reference value="Patient/Patient-Read-Example"/>
+        </beneficiary>
+        <payor>
+          <identifier>
+            <type>
+              <coding>
+                <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+                <code value="XX"/>
+              </coding>
+            </type>
+            <system value="http://fhir.de/sid/arge-ik/iknr"/>
+            <value value="108018007"/>
+          </identifier>
+          <display value="AOK Baden-Württemberg"/>
+        </payor>
+      </Coverage>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Coverage"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Coverage>
+        <id value="Coverage-Read-Private-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKVersicherungsverhaeltnisSelbstzahler"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <status value="active"/>
+        <type>
+          <coding>
+            <system value="http://fhir.de/CodeSystem/versicherungsart-de-basis"/>
+            <code value="SEL"/>
+            <display value="Selbstzahler"/>
+          </coding>
+        </type>
+        <beneficiary>
+          <reference value="Patient/Patient-Read-Example"/>
+        </beneficiary>
+        <payor>
+          <reference value="Patient/Patient-Read-Example"/>
+          <display value="Graf von und zu Mustermann"/>
+        </payor>
+      </Coverage>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Coverage"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Account>
+        <id value="Account-Read-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKAbrechnungsfall"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <identifier>
+          <type>
+            <coding>
+              <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+              <code value="AN"/>
+            </coding>
+          </type>
+          <system value="https://test.krankenhaus.de/fhir/sid/abrechnungsnummer"/>
+          <value value="0123456789"/>
+        </identifier>
+        <status value="active"/>
+        <type>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/v3-ActCode"/>
+            <code value="IMP"/>
+            <display value="inpatient encounter"/>
+          </coding>
+        </type>
+        <subject>
+          <reference value="Patient/Account-Read-Patient-Example"/>
+        </subject>
+        <coverage>
+          <extension url="http://fhir.de/StructureDefinition/ExtensionAbrechnungsart">
+            <valueCoding>
+              <system value="http://fhir.de/CodeSystem/dkgev/Abrechnungsart"/>
+              <code value="DRG"/>
+              <display value="Diagnosebezogene Fallgruppen"/>
+            </valueCoding>
+          </extension>
+          <coverage>
+            <reference value="Coverage/Coverage-Read-Statutory-Example"/>
+          </coverage>
+          <priority value="1"/>
+        </coverage>
+      </Account>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Account"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Condition>
+        <id value="Condition-Read-Resolved-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKDiagnose"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <clinicalStatus>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/condition-clinical"/>
+            <code value="resolved"/>
+            <display value="Resolved"/>
+          </coding>
+        </clinicalStatus>
+        <verificationStatus>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/condition-ver-status"/>
+            <code value="confirmed"/>
+            <display value="Confirmed"/>
+          </coding>
+        </verificationStatus>
+        <category>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/condition-category"/>
+            <code value="encounter-diagnosis"/>
+            <display value="Encounter Diagnosis"/>
+          </coding>
+        </category>
+        <code>
+          <coding>
+            <system value="http://fhir.de/CodeSystem/bfarm/icd-10-gm"/>
+            <version value="2026.0.0"/>
+            <code value="M17.0"/>
+            <display value="Primäre Gonarthrose, beidseitig"/>
+          </coding>
+        </code>
+        <bodySite>
+          <coding>
+            <system value="http://snomed.info/sct"/>
+            <version value="http://snomed.info/sct/11000274103/version/20251115"/>
+            <code value="49076000"/>
+            <display value="Kniegelenk"/>
+          </coding>
+        </bodySite>
+        <subject>
+          <reference value="Patient/Patient-Read-Example"/>
+        </subject>
+        <encounter>
+          <reference value="Encounter/Encounter-Read-In-Progress-Example"/>
+        </encounter>
+        <onsetDateTime value="2025-12-20"/>
+        <abatementDateTime value="2026-01-07"/>
+        <recordedDate value="2025-12-23"/>
+        <note>
+          <text value="Illness resolved"/>
+        </note>
+      </Condition>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Condition"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Condition>
+        <id value="Condition-Read-Active-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKDiagnose"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <extension url="http://hl7.org/fhir/StructureDefinition/condition-related">
+          <valueReference>
+            <reference value="Condition/Condition-Read-Resolved-Example"/>
+          </valueReference>
+        </extension>
+        <clinicalStatus>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/condition-clinical"/>
+            <code value="active"/>
+            <display value="Active"/>
+          </coding>
+        </clinicalStatus>
+        <category>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/condition-category"/>
+            <code value="encounter-diagnosis"/>
+            <display value="Encounter Diagnosis"/>
+          </coding>
+        </category>
+        <code>
+          <coding>
+            <system value="http://fhir.de/CodeSystem/bfarm/icd-10-gm"/>
+            <version value="2026.0.0"/>
+            <code value="J06.9"/>
+            <display value="Akute Infektion der oberen Atemwege, nicht näher bezeichnet"/>
+          </coding>
+        </code>
+        <bodySite>
+          <coding>
+            <system value="http://snomed.info/sct"/>
+            <version value="http://snomed.info/sct/11000274103/version/20251115"/>
+            <code value="49076000"/>
+            <display value="Kniegelenk"/>
+          </coding>
+        </bodySite>
+        <subject>
+          <reference value="Patient/Patient-Read-Example"/>
+        </subject>
+        <encounter>
+          <reference value="Encounter/Encounter-Read-In-Progress-Example"/>
+        </encounter>
+        <onsetAge>
+          <value value="52"/>
+          <unit value="years"/>
+          <system value="http://unitsofmeasure.org"/>
+          <code value="a"/>
+        </onsetAge>
+        <recordedDate value="2021-02-12"/>
+        <note>
+          <text value="Test note"/>
+        </note>
+      </Condition>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Condition"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Encounter>
+        <id value="Encounter-Read-In-Progress-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKKontaktGesundheitseinrichtung"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <extension url="http://fhir.de/StructureDefinition/Aufnahmegrund">
+          <extension url="ErsteUndZweiteStelle">
+            <valueCoding>
+              <system value="http://fhir.de/CodeSystem/dkgev/AufnahmegrundErsteUndZweiteStelle"/>
+              <code value="01"/>
+              <display value="Krankenhausbehandlung, vollstationär"/>
+            </valueCoding>
+          </extension>
+        </extension>
+        <identifier>
+          <type>
+            <coding>
+              <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+              <code value="VN"/>
+            </coding>
+          </type>
+          <system value="https://test.krankenhaus.de/fhir/sid/fallnr"/>
+          <value value="0123456789"/>
+        </identifier>
+        <status value="in-progress"/>
+        <class>
+          <system value="http://terminology.hl7.org/CodeSystem/v3-ActCode"/>
+          <code value="IMP"/>
+          <display value="inpatient encounter"/>
+        </class>
+        <type>
+          <coding>
+            <system value="http://fhir.de/CodeSystem/Kontaktebene"/>
+            <code value="abteilungskontakt"/>
+            <display value="Abteilungskontakt"/>
+          </coding>
+        </type>
+        <type>
+          <coding>
+            <system value="http://fhir.de/CodeSystem/kontaktart-de"/>
+            <code value="normalstationaer"/>
+            <display value="Normalstationär"/>
+          </coding>
+        </type>
+        <serviceType>
+          <coding>
+            <system value="http://fhir.de/CodeSystem/dkgev/Fachabteilungsschluessel"/>
+            <code value="1500"/>
+            <display value="Allgemeine Chirurgie"/>
+          </coding>
+        </serviceType>
+        <subject>
+          <reference value="Patient/Patient-Read-Example"/>
+        </subject>
+        <period>
+          <start value="2026-01-06"/>
+        </period>
+        <diagnosis>
+          <condition>
+            <reference value="Condition/Condition-Read-Active-Example"/>
+          </condition>
+          <use>
+            <coding>
+              <system value="http://fhir.de/CodeSystem/KontaktDiagnoseProzedur"/>
+              <code value="treatment-diagnosis"/>
+              <display value="Behandlungsrelevante Diagnosen"/>
+            </coding>
+          </use>
+          <rank value="1"/>
+        </diagnosis>
+        <hospitalization>
+          <admitSource>
+            <coding>
+              <system value="http://fhir.de/CodeSystem/dgkev/Aufnahmeanlass"/>
+              <code value="E"/>
+              <display value="Einweisung durch einen Arzt"/>
+            </coding>
+          </admitSource>
+        </hospitalization>
+        <location>
+          <location>
+            <reference value="Location/Location-Read-Example"/>
+            <identifier>
+              <system value="https://test.krankenhaus.de/fhir/sid/zimmerId"/>
+              <value value="Z001"/>
+            </identifier>
+            <display value="Z001"/>
+          </location>
+          <status value="active"/>
+          <physicalType>
+            <coding>
+              <system value="http://terminology.hl7.org/CodeSystem/location-physical-type"/>
+              <code value="ro"/>
+              <display value="Room"/>
+            </coding>
+          </physicalType>
+        </location>
+        <serviceProvider>
+          <reference value="Organization/Organization-Read-Example"/>
+          <identifier>
+            <system value="https://gematik.de/fhir/sid/telematik-id"/>
+            <value value="1234567890"/>
+          </identifier>
+          <display value="Hospital"/>
+        </serviceProvider>
+      </Encounter>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Encounter"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Encounter>
+        <id value="Encounter-Read-Finished-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKKontaktGesundheitseinrichtung"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <extension url="http://fhir.de/StructureDefinition/Aufnahmegrund">
+          <extension url="ErsteUndZweiteStelle">
+            <valueCoding>
+              <system value="http://fhir.de/CodeSystem/dkgev/AufnahmegrundErsteUndZweiteStelle"/>
+              <code value="01"/>
+              <display value="Krankenhausbehandlung, vollstationär"/>
+            </valueCoding>
+          </extension>
+        </extension>
+        <identifier>
+          <type>
+            <coding>
+              <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+              <code value="VN"/>
+            </coding>
+          </type>
+          <system value="https://test.krankenhaus.de/fhir/sid/fallnr"/>
+          <value value="0123456789"/>
+        </identifier>
+        <status value="finished"/>
+        <class>
+          <system value="http://terminology.hl7.org/CodeSystem/v3-ActCode"/>
+          <code value="IMP"/>
+          <display value="inpatient encounter"/>
+        </class>
+        <type>
+          <coding>
+            <system value="http://fhir.de/CodeSystem/Kontaktebene"/>
+            <code value="abteilungskontakt"/>
+            <display value="Abteilungskontakt"/>
+          </coding>
+        </type>
+        <type>
+          <coding>
+            <system value="http://fhir.de/CodeSystem/kontaktart-de"/>
+            <code value="normalstationaer"/>
+            <display value="Normalstationär"/>
+          </coding>
+        </type>
+        <serviceType>
+          <coding>
+            <system value="http://fhir.de/CodeSystem/dkgev/Fachabteilungsschluessel"/>
+            <code value="1500"/>
+            <display value="Allgemeine Chirurgie"/>
+          </coding>
+        </serviceType>
+        <subject>
+          <reference value="Patient/Account-Read-Patient-Example"/>
+        </subject>
+        <appointment>
+          <reference value="Appointment/Appointment-Read-Example"/>
+        </appointment>
+        <period>
+          <start value="2026-01-06"/>
+          <end value="2026-01-08"/>
+        </period>
+        <account>
+          <reference value="Account/Account-Read-Example"/>
+          <identifier>
+            <system value="https://test.krankenhaus.de/fhir/sid/abrechnungsnummer"/>
+            <value value="0123456789"/>
+          </identifier>
+        </account>
+        <hospitalization>
+          <admitSource>
+            <coding>
+              <system value="http://fhir.de/CodeSystem/dgkev/Aufnahmeanlass"/>
+              <code value="E"/>
+              <display value="Einweisung durch einen Arzt"/>
+            </coding>
+          </admitSource>
+        </hospitalization>
+        <location>
+          <location>
+            <reference value="Location/Location-Room-Read-Example"/>
+            <identifier>
+              <system value="https://test.krankenhaus.de/fhir/sid/zimmerId"/>
+              <value value="Z001"/>
+            </identifier>
+            <display value="Z001"/>
+          </location>
+          <status value="active"/>
+          <physicalType>
+            <coding>
+              <system value="http://terminology.hl7.org/CodeSystem/location-physical-type"/>
+              <code value="ro"/>
+              <display value="Room"/>
+            </coding>
+          </physicalType>
+        </location>
+        <serviceProvider>
+          <reference value="Organization/Organization-Read-Parent-Example"/>
+          <identifier>
+            <system value="https://gematik.de/fhir/sid/telematik-id"/>
+            <value value="9876543210"/>
+          </identifier>
+          <display value="Hospital"/>
+        </serviceProvider>
+      </Encounter>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Encounter"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Encounter>
+        <id value="Encounter-Read-Planned-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKKontaktGesundheitseinrichtung"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <extension url="http://fhir.de/StructureDefinition/Aufnahmegrund">
+          <extension url="ErsteUndZweiteStelle">
+            <valueCoding>
+              <system value="http://fhir.de/CodeSystem/dkgev/AufnahmegrundErsteUndZweiteStelle"/>
+              <code value="01"/>
+              <display value="Krankenhausbehandlung, vollstationär"/>
+            </valueCoding>
+          </extension>
+        </extension>
+        <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-Encounter.plannedStartDate">
+          <valueDateTime value="2026-02-12"/>
+        </extension>
+        <identifier>
+          <type>
+            <coding>
+              <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+              <code value="VN"/>
+            </coding>
+          </type>
+          <system value="https://test.krankenhaus.de/fhir/sid/fallnr"/>
+          <value value="0123456789"/>
+        </identifier>
+        <status value="planned"/>
+        <class>
+          <system value="http://terminology.hl7.org/CodeSystem/v3-ActCode"/>
+          <code value="IMP"/>
+          <display value="inpatient encounter"/>
+        </class>
+        <type>
+          <coding>
+            <system value="http://fhir.de/CodeSystem/Kontaktebene"/>
+            <code value="abteilungskontakt"/>
+            <display value="Abteilungskontakt"/>
+          </coding>
+        </type>
+        <type>
+          <coding>
+            <system value="http://fhir.de/CodeSystem/kontaktart-de"/>
+            <code value="normalstationaer"/>
+            <display value="Normalstationär"/>
+          </coding>
+        </type>
+        <serviceType>
+          <coding>
+            <system value="http://fhir.de/CodeSystem/dkgev/Fachabteilungsschluessel"/>
+            <code value="1500"/>
+            <display value="Allgemeine Chirurgie"/>
+          </coding>
+        </serviceType>
+        <subject>
+          <reference value="Patient/Patient-Read-Example"/>
+        </subject>
+        <hospitalization>
+          <admitSource>
+            <coding>
+              <system value="http://fhir.de/CodeSystem/dgkev/Aufnahmeanlass"/>
+              <code value="E"/>
+              <display value="Einweisung durch einen Arzt"/>
+            </coding>
+          </admitSource>
+        </hospitalization>
+        <location>
+          <location>
+            <display value="Surgery Department"/>
+          </location>
+          <status value="planned"/>
+        </location>
+        <serviceProvider>
+          <identifier>
+            <system value="https://gematik.de/fhir/sid/telematik-id"/>
+            <value value="123456789"/>
+          </identifier>
+          <display value="Hospital"/>
+        </serviceProvider>
+      </Encounter>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Encounter"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Appointment>
+        <id value="Appointment-Read-Example"/>
+        <meta>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <status value="fulfilled"/>
+        <description value="Aufnahmetermin Allgemeine Chirurgie"/>
+        <start value="2026-01-06T08:00:00+01:00"/>
+        <end value="2026-01-06T09:00:00+01:00"/>
+        <participant>
+          <actor>
+            <reference value="Patient/Account-Read-Patient-Example"/>
+          </actor>
+          <status value="accepted"/>
+        </participant>
+        <participant>
+          <actor>
+            <reference value="Practitioner/Practitioner-Read-Example"/>
+          </actor>
+          <status value="accepted"/>
+        </participant>
+      </Appointment>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Appointment"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Procedure>
+        <id value="Procedure-Read-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKProzedur"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <extension url="http://fhir.de/StructureDefinition/ProzedurDokumentationsdatum">
+          <valueDateTime value="2026-01-05"/>
+        </extension>
+        <status value="completed"/>
+        <category>
+          <coding>
+            <system value="http://snomed.info/sct"/>
+            <version value="http://snomed.info/sct/11000274103/version/20251115"/>
+            <code value="387713003"/>
+            <display value="Chirurgische Prozedur"/>
+          </coding>
+        </category>
+        <code>
+          <coding>
+            <system value="http://snomed.info/sct"/>
+            <version value="http://snomed.info/sct/11000274103/version/20251115"/>
+            <code value="6025007"/>
+            <display value="Appendektomie"/>
+          </coding>
+          <coding>
+            <system value="http://fhir.de/CodeSystem/bfarm/ops"/>
+            <version value="2026"/>
+            <code value="5-470.11"/>
+            <display value="Appendektomie, laparoskopisch"/>
+          </coding>
+        </code>
+        <subject>
+          <reference value="Patient/Patient-Read-Example"/>
+        </subject>
+        <encounter>
+          <reference value="Encounter/Encounter-Read-In-Progress-Example"/>
+        </encounter>
+        <performedDateTime value="2026-01-05"/>
+        <note>
+          <text value="Test note"/>
+        </note>
+      </Procedure>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Procedure"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <AllergyIntolerance>
+        <id value="AllergyIntolerance-Read-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKAllergieUnvertraeglichkeit"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <clinicalStatus>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical"/>
+            <code value="active"/>
+            <display value="Active"/>
+          </coding>
+        </clinicalStatus>
+        <verificationStatus>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/allergyintolerance-verification"/>
+            <code value="confirmed"/>
+            <display value="Confirmed"/>
+          </coding>
+        </verificationStatus>
+        <type value="allergy"/>
+        <category value="environment"/>
+        <criticality value="low"/>
+        <code>
+          <coding>
+            <system value="http://snomed.info/sct"/>
+            <version value="http://snomed.info/sct/11000274103/version/20251115"/>
+            <code value="256262001"/>
+            <display value="Betula pendula pollen"/>
+          </coding>
+        </code>
+        <patient>
+          <reference value="Patient/Patient-Read-Example"/>
+        </patient>
+        <encounter>
+          <reference value="Encounter/Encounter-Read-In-Progress-Example"/>
+        </encounter>
+        <onsetDateTime value="2025-12-01"/>
+        <recordedDate value="2026-01-05T10:00:00+01:00"/>
+        <recorder>
+          <display value="Dr. Martin Mustermann"/>
+        </recorder>
+        <asserter>
+          <display value="Dr. Berta Beispiel"/>
+        </asserter>
+        <note>
+          <authorReference>
+            <reference value="Practitioner/Practitioner-Read-Example"/>
+          </authorReference>
+          <time value="2026-01-05T10:00:00+01:00"/>
+          <text value="Test note"/>
+        </note>
+        <reaction>
+          <manifestation>
+            <coding>
+              <system value="http://snomed.info/sct"/>
+              <version value="http://snomed.info/sct/11000274103/version/20251115"/>
+              <code value="76067001"/>
+              <display value="Sneezing (finding)"/>
+            </coding>
+          </manifestation>
+          <severity value="moderate"/>
+          <exposureRoute>
+            <coding>
+              <system value="http://snomed.info/sct"/>
+              <version value="http://snomed.info/sct/11000274103/version/20251115"/>
+              <code value="14910006"/>
+              <display value="Inspiration"/>
+            </coding>
+          </exposureRoute>
+        </reaction>
+      </AllergyIntolerance>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="AllergyIntolerance"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Observation>
+        <id value="Alcohol-Abuse-Read-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKAlkoholAbusus"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <status value="final"/>
+        <code>
+          <coding>
+            <system value="http://snomed.info/sct"/>
+            <version value="http://snomed.info/sct/11000274103/version/20251115"/>
+            <code value="15167005"/>
+            <display value="Schädlicher Gebrauch von Alkohol"/>
+          </coding>
+          <coding>
+            <system value="http://loinc.org"/>
+            <version value="2.81"/>
+            <code value="74043-1"/>
+            <display value="Alcohol use disorder"/>
+          </coding>
+        </code>
+        <subject>
+          <reference value="Patient/Patient-Read-Extended-Example"/>
+        </subject>
+        <encounter>
+          <reference value="Encounter/Encounter-Read-In-Progress-Example"/>
+        </encounter>
+        <effectiveDateTime value="2026-01-06"/>
+        <performer>
+          <reference value="Practitioner/Practitioner-Read-Example"/>
+        </performer>
+        <valueCodeableConcept>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/v2-0532"/>
+            <code value="Y"/>
+            <display value="Yes"/>
+          </coding>
+        </valueCodeableConcept>
+      </Observation>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Observation"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Observation>
+        <id value="Breastfeeding-Read-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKStillstatus"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <status value="final"/>
+        <code>
+          <coding>
+            <system value="http://snomed.info/sct"/>
+            <version value="http://snomed.info/sct/11000274103/version/20251115"/>
+            <code value="413712001"/>
+            <display value="Breastfeeding (mother)"/>
+          </coding>
+          <coding>
+            <system value="http://loinc.org"/>
+            <version value="2.81"/>
+            <code value="63895-7"/>
+            <display value="Breastfeeding status"/>
+          </coding>
+        </code>
+        <subject>
+          <reference value="Patient/Patient-Read-Extended-Example"/>
+        </subject>
+        <encounter>
+          <reference value="Encounter/Encounter-Read-In-Progress-Example"/>
+        </encounter>
+        <effectiveDateTime value="2026-01-06"/>
+        <performer>
+          <reference value="Practitioner/Practitioner-Read-Example"/>
+        </performer>
+        <valueCodeableConcept>
+          <coding>
+            <system value="http://loinc.org"/>
+            <version value="2.81"/>
+            <code value="LA29252-6"/>
+            <display value="Currently breastfeeding"/>
+          </coding>
+        </valueCodeableConcept>
+      </Observation>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Observation"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Observation>
+        <id value="Expected-Pregnancy-Delivery-Date-Read-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKSchwangerschaftErwarteterEntbindungstermin"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <status value="final"/>
+        <code>
+          <coding>
+            <system value="http://loinc.org"/>
+            <version value="2.81"/>
+            <code value="11779-6"/>
+            <display value="Delivery date Estimated from last menstrual period"/>
+          </coding>
+        </code>
+        <subject>
+          <reference value="Patient/Patient-Read-Extended-Example"/>
+        </subject>
+        <encounter>
+          <reference value="Encounter/Encounter-Read-In-Progress-Example"/>
+        </encounter>
+        <effectiveDateTime value="2026-01-06"/>
+        <performer>
+          <reference value="Practitioner/Practitioner-Read-Example"/>
+        </performer>
+        <valueDateTime value="2026-01-06"/>
+      </Observation>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Observation"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Observation>
+        <id value="Pregnancy-Status-Read-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKSchwangerschaftsstatus"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <status value="final"/>
+        <code>
+          <coding>
+            <system value="http://loinc.org"/>
+            <version value="2.81"/>
+            <code value="82810-3"/>
+            <display value="Pregnancy status"/>
+          </coding>
+        </code>
+        <subject>
+          <reference value="Patient/Patient-Read-Extended-Example"/>
+        </subject>
+        <encounter>
+          <reference value="Encounter/Encounter-Read-In-Progress-Example"/>
+        </encounter>
+        <effectiveDateTime value="2026-01-06"/>
+        <performer>
+          <reference value="Practitioner/Practitioner-Read-Example"/>
+        </performer>
+        <valueCodeableConcept>
+          <coding>
+            <system value="http://loinc.org"/>
+            <version value="2.81"/>
+            <code value="LA15173-0"/>
+            <display value="Pregnant"/>
+          </coding>
+        </valueCodeableConcept>
+        <hasMember>
+          <reference value="Observation/Expected-Pregnancy-Delivery-Date-Read-Example"/>
+        </hasMember>
+      </Observation>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Observation"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Observation>
+        <id value="Smoking-Status-Read-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKRaucherStatus"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <status value="final"/>
+        <code>
+          <coding>
+            <system value="http://snomed.info/sct"/>
+            <version value="http://snomed.info/sct/11000274103/version/20251115"/>
+            <code value="77176002"/>
+            <display value="Smoker"/>
+          </coding>
+          <coding>
+            <system value="http://loinc.org"/>
+            <version value="2.81"/>
+            <code value="72166-2"/>
+            <display value="Tobacco smoking status"/>
+          </coding>
+        </code>
+        <subject>
+          <reference value="Patient/Patient-Read-Extended-Example"/>
+        </subject>
+        <encounter>
+          <reference value="Encounter/Encounter-Read-In-Progress-Example"/>
+        </encounter>
+        <effectiveDateTime value="2026-01-06"/>
+        <performer>
+          <reference value="Practitioner/Practitioner-Read-Example"/>
+        </performer>
+        <valueCodeableConcept>
+          <coding>
+            <system value="http://loinc.org"/>
+            <version value="2.81"/>
+            <code value="LA15920-4"/>
+            <display value="Former smoker"/>
+          </coding>
+        </valueCodeableConcept>
+      </Observation>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Observation"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <Binary>
+        <id value="Binary-Read-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKBinary"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <contentType value="text/plain"/>
+        <securityContext>
+          <reference value="Patient/Patient-Read-Example"/>
+        </securityContext>
+        <data value="VGVzdA=="/>
+      </Binary>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="Binary"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <CodeSystem>
+        <id value="CodeSystem-Read-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKCodeSystem"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <url value="http://example.org/fhir/CodeSystem/TestKatalog"/>
+        <version value="1.0.0"/>
+        <name value="Test Catalog"/>
+        <title value="Test Catalog"/>
+        <status value="active"/>
+        <experimental value="true"/>
+        <date value="2026-01-01"/>
+        <publisher value="gematik GmbH"/>
+        <caseSensitive value="true"/>
+        <content value="complete"/>
+        <concept>
+          <code value="test"/>
+          <display value="Test"/>
+          <definition value="This is a test code"/>
+        </concept>
+      </CodeSystem>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="CodeSystem"/>
+    </request>
+  </entry>
+  <entry>
+    <resource>
+      <ValueSet>
+        <id value="ValueSet-Read-Example"/>
+        <meta>
+          <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKValueSet"/>
+          <tag>
+            <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+            <code value="external"/>
+          </tag>
+        </meta>
+        <url value="http://example.org/fhir/ValueSet/TestValueSet"/>
+        <version value="1.0.0"/>
+        <name value="TestValueSet"/>
+        <title value="TestValueSet"/>
+        <status value="active"/>
+        <experimental value="true"/>
+        <date value="2026-01-01"/>
+        <publisher value="gematik GmbH"/>
+        <useContext>
+          <code>
+            <system value="http://terminology.hl7.org/CodeSystem/usage-context-type"/>
+            <code value="focus"/>
+          </code>
+          <valueCodeableConcept>
+            <coding>
+              <system value="http://hl7.org/fhir/resource-types"/>
+              <code value="Encounter"/>
+              <display value="Encounter"/>
+            </coding>
+          </valueCodeableConcept>
+        </useContext>
+        <compose>
+          <include>
+            <system value="http://hl7.org/fhir/days-of-week"/>
+            <concept>
+              <code value="sat"/>
+              <display value="Saturday"/>
+            </concept>
+            <concept>
+              <code value="sun"/>
+              <display value="Sunday"/>
+            </concept>
+          </include>
+        </compose>
+        <expansion>
+          <identifier value="urn:uuid:9c1dd8d7-1b0e-4b5e-9a3f-9f0a6e15a111"/>
+          <timestamp value="2026-01-01T00:00:00+01:00"/>
+          <total value="2"/>
+          <contains>
+            <system value="http://hl7.org/fhir/days-of-week"/>
+            <version value="4.0.1"/>
+            <code value="sat"/>
+            <display value="Saturday"/>
+          </contains>
+          <contains>
+            <system value="http://hl7.org/fhir/days-of-week"/>
+            <version value="4.0.1"/>
+            <code value="sun"/>
+            <display value="Sunday"/>
+          </contains>
+        </expansion>
+      </ValueSet>
+    </resource>
+    <request>
+      <method value="POST"/>
+      <url value="ValueSet"/>
+    </request>
+  </entry>
+</Bundle>

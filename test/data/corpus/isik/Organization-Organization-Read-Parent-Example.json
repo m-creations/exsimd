@@ -1,0 +1,23 @@
+{
+  "resourceType": "Organization",
+  "id": "Organization-Read-Parent-Example",
+  "identifier": [
+    {
+      "system": "https://gematik.de/fhir/sid/telematik-id",
+      "value": "9876543210"
+    }
+  ],
+  "active": true,
+  "name": "Klinikverbund Entenhausen",
+  "meta": {
+    "profile": [
+      "https://gematik.de/fhir/isik/StructureDefinition/ISiKOrganisation"
+    ],
+    "tag": [
+      {
+        "system": "http://fhir.de/CodeSystem/common-meta-tag-de",
+        "code": "external"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "resourceType": "Observation",
+  "id": "Expected-Pregnancy-Delivery-Date-Read-Example",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "version": "2.81",
+        "code": "11779-6",
+        "display": "Delivery date Estimated from last menstrual period"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/Patient-Read-Extended-Example"
+  },
+  "encounter": {
+    "reference": "Encounter/Encounter-Read-In-Progress-Example"
+  },
+  "performer": [
+    {
+      "reference": "Practitioner/Practitioner-Read-Example"
+    }
+  ],
+  "effectiveDateTime": "2026-01-06",
+  "valueDateTime": "2026-01-06",
+  "meta": {
+    "profile": [
+      "https://gematik.de/fhir/isik/StructureDefinition/ISiKSchwangerschaftErwarteterEntbindungstermin"
+    ],
+    "tag": [
+      {
+        "system": "http://fhir.de/CodeSystem/common-meta-tag-de",
+        "code": "external"
+      }
+    ]
+  }
+}

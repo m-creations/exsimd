@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Coverage xmlns="http://hl7.org/fhir">
+  <id value="Coverage-Read-Private-Example"/>
+  <meta>
+    <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKVersicherungsverhaeltnisSelbstzahler"/>
+    <tag>
+      <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+      <code value="external"/>
+    </tag>
+  </meta>
+  <status value="active"/>
+  <type>
+    <coding>
+      <system value="http://fhir.de/CodeSystem/versicherungsart-de-basis"/>
+      <code value="SEL"/>
+      <display value="Selbstzahler"/>
+    </coding>
+  </type>
+  <beneficiary>
+    <reference value="Patient/Patient-Read-Example"/>
+  </beneficiary>
+  <payor>
+    <reference value="Patient/Patient-Read-Example"/>
+    <display value="Graf von und zu Mustermann"/>
+  </payor>
+</Coverage>

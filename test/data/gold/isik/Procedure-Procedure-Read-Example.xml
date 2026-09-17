@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Procedure xmlns="http://hl7.org/fhir">
+  <id value="Procedure-Read-Example"/>
+  <meta>
+    <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKProzedur"/>
+    <tag>
+      <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+      <code value="external"/>
+    </tag>
+  </meta>
+  <extension url="http://fhir.de/StructureDefinition/ProzedurDokumentationsdatum">
+    <valueDateTime value="2026-01-05"/>
+  </extension>
+  <status value="completed"/>
+  <category>
+    <coding>
+      <system value="http://snomed.info/sct"/>
+      <version value="http://snomed.info/sct/11000274103/version/20251115"/>
+      <code value="387713003"/>
+      <display value="Chirurgische Prozedur"/>
+    </coding>
+  </category>
+  <code>
+    <coding>
+      <system value="http://snomed.info/sct"/>
+      <version value="http://snomed.info/sct/11000274103/version/20251115"/>
+      <code value="6025007"/>
+      <display value="Appendektomie"/>
+    </coding>
+    <coding>
+      <system value="http://fhir.de/CodeSystem/bfarm/ops"/>
+      <version value="2026"/>
+      <code value="5-470.11"/>
+      <display value="Appendektomie, laparoskopisch"/>
+    </coding>
+  </code>
+  <subject>
+    <reference value="Patient/Patient-Read-Example"/>
+  </subject>
+  <encounter>
+    <reference value="Encounter/Encounter-Read-In-Progress-Example"/>
+  </encounter>
+  <performedDateTime value="2026-01-05"/>
+  <note>
+    <text value="Test note"/>
+  </note>
+</Procedure>

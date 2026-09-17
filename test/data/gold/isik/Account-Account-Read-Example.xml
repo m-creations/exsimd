@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Account xmlns="http://hl7.org/fhir">
+  <id value="Account-Read-Example"/>
+  <meta>
+    <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKAbrechnungsfall"/>
+    <tag>
+      <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+      <code value="external"/>
+    </tag>
+  </meta>
+  <identifier>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="AN"/>
+      </coding>
+    </type>
+    <system value="https://test.krankenhaus.de/fhir/sid/abrechnungsnummer"/>
+    <value value="0123456789"/>
+  </identifier>
+  <status value="active"/>
+  <type>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/v3-ActCode"/>
+      <code value="IMP"/>
+      <display value="inpatient encounter"/>
+    </coding>
+  </type>
+  <subject>
+    <reference value="Patient/Account-Read-Patient-Example"/>
+  </subject>
+  <coverage>
+    <extension url="http://fhir.de/StructureDefinition/ExtensionAbrechnungsart">
+      <valueCoding>
+        <system value="http://fhir.de/CodeSystem/dkgev/Abrechnungsart"/>
+        <code value="DRG"/>
+        <display value="Diagnosebezogene Fallgruppen"/>
+      </valueCoding>
+    </extension>
+    <coverage>
+      <reference value="Coverage/Coverage-Read-Statutory-Example"/>
+    </coverage>
+    <priority value="1"/>
+  </coverage>
+</Account>

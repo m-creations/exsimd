@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Binary xmlns="http://hl7.org/fhir">
+  <id value="Binary-Read-Example"/>
+  <meta>
+    <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKBinary"/>
+    <tag>
+      <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+      <code value="external"/>
+    </tag>
+  </meta>
+  <contentType value="text/plain"/>
+  <securityContext>
+    <reference value="Patient/Patient-Read-Example"/>
+  </securityContext>
+  <data value="VGVzdA=="/>
+</Binary>

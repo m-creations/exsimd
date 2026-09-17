@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="ValueSet-Read-Example"/>
+  <meta>
+    <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKValueSet"/>
+    <tag>
+      <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+      <code value="external"/>
+    </tag>
+  </meta>
+  <url value="http://example.org/fhir/ValueSet/TestValueSet"/>
+  <version value="1.0.0"/>
+  <name value="TestValueSet"/>
+  <title value="TestValueSet"/>
+  <status value="active"/>
+  <experimental value="true"/>
+  <date value="2026-01-01"/>
+  <publisher value="gematik GmbH"/>
+  <useContext>
+    <code>
+      <system value="http://terminology.hl7.org/CodeSystem/usage-context-type"/>
+      <code value="focus"/>
+    </code>
+    <valueCodeableConcept>
+      <coding>
+        <system value="http://hl7.org/fhir/resource-types"/>
+        <code value="Encounter"/>
+        <display value="Encounter"/>
+      </coding>
+    </valueCodeableConcept>
+  </useContext>
+  <compose>
+    <include>
+      <system value="http://hl7.org/fhir/days-of-week"/>
+      <concept>
+        <code value="sat"/>
+        <display value="Saturday"/>
+      </concept>
+      <concept>
+        <code value="sun"/>
+        <display value="Sunday"/>
+      </concept>
+    </include>
+  </compose>
+  <expansion>
+    <identifier value="urn:uuid:9c1dd8d7-1b0e-4b5e-9a3f-9f0a6e15a111"/>
+    <timestamp value="2026-01-01T00:00:00+01:00"/>
+    <total value="2"/>
+    <contains>
+      <system value="http://hl7.org/fhir/days-of-week"/>
+      <version value="4.0.1"/>
+      <code value="sat"/>
+      <display value="Saturday"/>
+    </contains>
+    <contains>
+      <system value="http://hl7.org/fhir/days-of-week"/>
+      <version value="4.0.1"/>
+      <code value="sun"/>
+      <display value="Sunday"/>
+    </contains>
+  </expansion>
+</ValueSet>

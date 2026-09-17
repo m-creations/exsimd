@@ -1,0 +1,53 @@
+{
+  "resourceType": "Observation",
+  "id": "Pregnancy-Status-Read-Example",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "version": "2.81",
+        "code": "82810-3",
+        "display": "Pregnancy status"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/Patient-Read-Extended-Example"
+  },
+  "encounter": {
+    "reference": "Encounter/Encounter-Read-In-Progress-Example"
+  },
+  "performer": [
+    {
+      "reference": "Practitioner/Practitioner-Read-Example"
+    }
+  ],
+  "effectiveDateTime": "2026-01-06",
+  "valueCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "version": "2.81",
+        "code": "LA15173-0",
+        "display": "Pregnant"
+      }
+    ]
+  },
+  "hasMember": [
+    {
+      "reference": "Observation/Expected-Pregnancy-Delivery-Date-Read-Example"
+    }
+  ],
+  "meta": {
+    "profile": [
+      "https://gematik.de/fhir/isik/StructureDefinition/ISiKSchwangerschaftsstatus"
+    ],
+    "tag": [
+      {
+        "system": "http://fhir.de/CodeSystem/common-meta-tag-de",
+        "code": "external"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "resourceType": "Binary",
+  "id": "Binary-Read-Example",
+  "contentType": "text/plain",
+  "securityContext": {
+    "reference": "Patient/Patient-Read-Example"
+  },
+  "data": "VGVzdA==",
+  "meta": {
+    "profile": [
+      "https://gematik.de/fhir/isik/StructureDefinition/ISiKBinary"
+    ],
+    "tag": [
+      {
+        "system": "http://fhir.de/CodeSystem/common-meta-tag-de",
+        "code": "external"
+      }
+    ]
+  }
+}

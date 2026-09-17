@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<AllergyIntolerance xmlns="http://hl7.org/fhir">
+  <id value="AllergyIntolerance-Read-Example"/>
+  <meta>
+    <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKAllergieUnvertraeglichkeit"/>
+    <tag>
+      <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+      <code value="external"/>
+    </tag>
+  </meta>
+  <clinicalStatus>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical"/>
+      <code value="active"/>
+      <display value="Active"/>
+    </coding>
+  </clinicalStatus>
+  <verificationStatus>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/allergyintolerance-verification"/>
+      <code value="confirmed"/>
+      <display value="Confirmed"/>
+    </coding>
+  </verificationStatus>
+  <type value="allergy"/>
+  <category value="environment"/>
+  <criticality value="low"/>
+  <code>
+    <coding>
+      <system value="http://snomed.info/sct"/>
+      <version value="http://snomed.info/sct/11000274103/version/20251115"/>
+      <code value="256262001"/>
+      <display value="Betula pendula pollen"/>
+    </coding>
+  </code>
+  <patient>
+    <reference value="Patient/Patient-Read-Example"/>
+  </patient>
+  <encounter>
+    <reference value="Encounter/Encounter-Read-In-Progress-Example"/>
+  </encounter>
+  <onsetDateTime value="2025-12-01"/>
+  <recordedDate value="2026-01-05T10:00:00+01:00"/>
+  <recorder>
+    <display value="Dr. Martin Mustermann"/>
+  </recorder>
+  <asserter>
+    <display value="Dr. Berta Beispiel"/>
+  </asserter>
+  <note>
+    <authorReference>
+      <reference value="Practitioner/Practitioner-Read-Example"/>
+    </authorReference>
+    <time value="2026-01-05T10:00:00+01:00"/>
+    <text value="Test note"/>
+  </note>
+  <reaction>
+    <manifestation>
+      <coding>
+        <system value="http://snomed.info/sct"/>
+        <version value="http://snomed.info/sct/11000274103/version/20251115"/>
+        <code value="76067001"/>
+        <display value="Sneezing (finding)"/>
+      </coding>
+    </manifestation>
+    <severity value="moderate"/>
+    <exposureRoute>
+      <coding>
+        <system value="http://snomed.info/sct"/>
+        <version value="http://snomed.info/sct/11000274103/version/20251115"/>
+        <code value="14910006"/>
+        <display value="Inspiration"/>
+      </coding>
+    </exposureRoute>
+  </reaction>
+</AllergyIntolerance>

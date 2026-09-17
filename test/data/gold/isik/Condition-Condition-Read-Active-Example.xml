@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Condition xmlns="http://hl7.org/fhir">
+  <id value="Condition-Read-Active-Example"/>
+  <meta>
+    <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKDiagnose"/>
+    <tag>
+      <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+      <code value="external"/>
+    </tag>
+  </meta>
+  <extension url="http://hl7.org/fhir/StructureDefinition/condition-related">
+    <valueReference>
+      <reference value="Condition/Condition-Read-Resolved-Example"/>
+    </valueReference>
+  </extension>
+  <clinicalStatus>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/condition-clinical"/>
+      <code value="active"/>
+      <display value="Active"/>
+    </coding>
+  </clinicalStatus>
+  <category>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/condition-category"/>
+      <code value="encounter-diagnosis"/>
+      <display value="Encounter Diagnosis"/>
+    </coding>
+  </category>
+  <code>
+    <coding>
+      <system value="http://fhir.de/CodeSystem/bfarm/icd-10-gm"/>
+      <version value="2026.0.0"/>
+      <code value="J06.9"/>
+      <display value="Akute Infektion der oberen Atemwege, nicht näher bezeichnet"/>
+    </coding>
+  </code>
+  <bodySite>
+    <coding>
+      <system value="http://snomed.info/sct"/>
+      <version value="http://snomed.info/sct/11000274103/version/20251115"/>
+      <code value="49076000"/>
+      <display value="Kniegelenk"/>
+    </coding>
+  </bodySite>
+  <subject>
+    <reference value="Patient/Patient-Read-Example"/>
+  </subject>
+  <encounter>
+    <reference value="Encounter/Encounter-Read-In-Progress-Example"/>
+  </encounter>
+  <onsetAge>
+    <value value="52"/>
+    <unit value="years"/>
+    <system value="http://unitsofmeasure.org"/>
+    <code value="a"/>
+  </onsetAge>
+  <recordedDate value="2021-02-12"/>
+  <note>
+    <text value="Test note"/>
+  </note>
+</Condition>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Location xmlns="http://hl7.org/fhir">
+  <id value="Location-Room-Read-Example"/>
+  <meta>
+    <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKStandortRaum"/>
+    <tag>
+      <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+      <code value="external"/>
+    </tag>
+  </meta>
+  <identifier>
+    <system value="https://test.krankenhaus.de/fhir/sid/zimmerId"/>
+    <value value="Z001"/>
+  </identifier>
+  <status value="active"/>
+  <operationalStatus>
+    <system value="http://terminology.hl7.org/CodeSystem/v2-0116"/>
+    <code value="O"/>
+    <display value="Occupied"/>
+  </operationalStatus>
+  <name value="Z001"/>
+  <mode value="instance"/>
+  <physicalType>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/location-physical-type"/>
+      <code value="ro"/>
+      <display value="Room"/>
+    </coding>
+  </physicalType>
+  <managingOrganization>
+    <reference value="Organization/Organization-Read-Example"/>
+  </managingOrganization>
+  <partOf>
+    <reference value="Location/Location-Read-Example"/>
+  </partOf>
+</Location>

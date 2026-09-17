@@ -2,3 +2,6 @@
 *~
 /qlot/
 /.qlot/
+/tools/
+/test/data/corpus/full/
+__pycache__/

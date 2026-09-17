@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Organization xmlns="http://hl7.org/fhir">
+  <id value="Organization-Read-Parent-Example"/>
+  <meta>
+    <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKOrganisation"/>
+    <tag>
+      <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+      <code value="external"/>
+    </tag>
+  </meta>
+  <identifier>
+    <system value="https://gematik.de/fhir/sid/telematik-id"/>
+    <value value="9876543210"/>
+  </identifier>
+  <active value="true"/>
+  <name value="Klinikverbund Entenhausen"/>
+</Organization>

@@ -1,0 +1,76 @@
+{
+  "resourceType": "ValueSet",
+  "id": "ValueSet-Read-Example",
+  "url": "http://example.org/fhir/ValueSet/TestValueSet",
+  "version": "1.0.0",
+  "name": "TestValueSet",
+  "title": "TestValueSet",
+  "status": "active",
+  "experimental": true,
+  "publisher": "gematik GmbH",
+  "date": "2026-01-01",
+  "useContext": [
+    {
+      "code": {
+        "system": "http://terminology.hl7.org/CodeSystem/usage-context-type",
+        "code": "focus"
+      },
+      "valueCodeableConcept": {
+        "coding": [
+          {
+            "system": "http://hl7.org/fhir/resource-types",
+            "code": "Encounter",
+            "display": "Encounter"
+          }
+        ]
+      }
+    }
+  ],
+  "compose": {
+    "include": [
+      {
+        "system": "http://hl7.org/fhir/days-of-week",
+        "concept": [
+          {
+            "code": "sat",
+            "display": "Saturday"
+          },
+          {
+            "code": "sun",
+            "display": "Sunday"
+          }
+        ]
+      }
+    ]
+  },
+  "expansion": {
+    "identifier": "urn:uuid:9c1dd8d7-1b0e-4b5e-9a3f-9f0a6e15a111",
+    "timestamp": "2026-01-01T00:00:00+01:00",
+    "total": 2,
+    "contains": [
+      {
+        "system": "http://hl7.org/fhir/days-of-week",
+        "version": "4.0.1",
+        "code": "sat",
+        "display": "Saturday"
+      },
+      {
+        "system": "http://hl7.org/fhir/days-of-week",
+        "version": "4.0.1",
+        "code": "sun",
+        "display": "Sunday"
+      }
+    ]
+  },
+  "meta": {
+    "profile": [
+      "https://gematik.de/fhir/isik/StructureDefinition/ISiKValueSet"
+    ],
+    "tag": [
+      {
+        "system": "http://fhir.de/CodeSystem/common-meta-tag-de",
+        "code": "external"
+      }
+    ]
+  }
+}

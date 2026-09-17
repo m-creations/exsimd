@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Organization xmlns="http://hl7.org/fhir">
+  <id value="Organization-Read-Example"/>
+  <meta>
+    <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKOrganisation"/>
+    <tag>
+      <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+      <code value="external"/>
+    </tag>
+  </meta>
+  <identifier>
+    <system value="http://fhir.de/sid/arge-ik/iknr"/>
+    <value value="260120196"/>
+  </identifier>
+  <identifier>
+    <system value="https://fhir.kbv.de/NamingSystem/KBV_NS_Base_BSNR"/>
+    <value value="345678975"/>
+  </identifier>
+  <identifier>
+    <system value="https://gematik.de/fhir/sid/telematik-id"/>
+    <value value="1234567890"/>
+  </identifier>
+  <identifier>
+    <type>
+      <coding>
+        <system value="http://snomed.info/sct"/>
+        <version value="http://snomed.info/sct/11000274103/version/20251115"/>
+        <code value="225746001"/>
+        <display value="Organisationseinheit"/>
+      </coding>
+    </type>
+    <system value="https://fhir.krankenhaus.example/sid/OrgaID"/>
+    <value value="123456"/>
+  </identifier>
+  <active value="true"/>
+  <type>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/organization-type"/>
+      <code value="edu"/>
+      <display value="Educational Institute"/>
+    </coding>
+  </type>
+  <name value="Uniklinik Entenhausen"/>
+  <alias value="UKE"/>
+  <telecom>
+    <system value="phone"/>
+    <value value="+49 123 4567890"/>
+  </telecom>
+  <address>
+    <type value="postal"/>
+    <line value="Hauptstraße 12">
+      <extension url="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-postBox">
+        <valueString value="Hauptstraße 12"/>
+      </extension>
+    </line>
+    <city value="Berlin"/>
+    <postalCode value="10827"/>
+    <country value="DE"/>
+  </address>
+  <address>
+    <type value="physical"/>
+    <line value="Hauptstraße 14">
+      <extension url="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-streetName">
+        <valueString value="Hauptstraße"/>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-houseNumber">
+        <valueString value="14"/>
+      </extension>
+    </line>
+    <city value="Berlin"/>
+    <postalCode value="10827"/>
+    <country value="DE"/>
+  </address>
+  <partOf>
+    <reference value="Organization/Organization-Read-Parent-Example"/>
+  </partOf>
+  <contact>
+    <purpose>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/contactentity-type"/>
+        <code value="BILL"/>
+        <display value="Billing"/>
+      </coding>
+    </purpose>
+    <name>
+      <use value="official"/>
+      <family value="Mustermann"/>
+      <given value="Max"/>
+      <prefix value="Dr."/>
+    </name>
+    <telecom>
+      <system value="phone"/>
+      <value value="+49 987 6543210"/>
+    </telecom>
+  </contact>
+</Organization>

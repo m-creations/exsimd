@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Encounter xmlns="http://hl7.org/fhir">
+  <id value="Encounter-Read-Finished-Example"/>
+  <meta>
+    <profile value="https://gematik.de/fhir/isik/StructureDefinition/ISiKKontaktGesundheitseinrichtung"/>
+    <tag>
+      <system value="http://fhir.de/CodeSystem/common-meta-tag-de"/>
+      <code value="external"/>
+    </tag>
+  </meta>
+  <extension url="http://fhir.de/StructureDefinition/Aufnahmegrund">
+    <extension url="ErsteUndZweiteStelle">
+      <valueCoding>
+        <system value="http://fhir.de/CodeSystem/dkgev/AufnahmegrundErsteUndZweiteStelle"/>
+        <code value="01"/>
+        <display value="Krankenhausbehandlung, vollstationär"/>
+      </valueCoding>
+    </extension>
+  </extension>
+  <identifier>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="VN"/>
+      </coding>
+    </type>
+    <system value="https://test.krankenhaus.de/fhir/sid/fallnr"/>
+    <value value="0123456789"/>
+  </identifier>
+  <status value="finished"/>
+  <class>
+    <system value="http://terminology.hl7.org/CodeSystem/v3-ActCode"/>
+    <code value="IMP"/>
+    <display value="inpatient encounter"/>
+  </class>
+  <type>
+    <coding>
+      <system value="http://fhir.de/CodeSystem/Kontaktebene"/>
+      <code value="abteilungskontakt"/>
+      <display value="Abteilungskontakt"/>
+    </coding>
+  </type>
+  <type>
+    <coding>
+      <system value="http://fhir.de/CodeSystem/kontaktart-de"/>
+      <code value="normalstationaer"/>
+      <display value="Normalstationär"/>
+    </coding>
+  </type>
+  <serviceType>
+    <coding>
+      <system value="http://fhir.de/CodeSystem/dkgev/Fachabteilungsschluessel"/>
+      <code value="1500"/>
+      <display value="Allgemeine Chirurgie"/>
+    </coding>
+  </serviceType>
+  <subject>
+    <reference value="Patient/Account-Read-Patient-Example"/>
+  </subject>
+  <appointment>
+    <reference value="Appointment/Appointment-Read-Example"/>
+  </appointment>
+  <period>
+    <start value="2026-01-06"/>
+    <end value="2026-01-08"/>
+  </period>
+  <account>
+    <reference value="Account/Account-Read-Example"/>
+    <identifier>
+      <system value="https://test.krankenhaus.de/fhir/sid/abrechnungsnummer"/>
+      <value value="0123456789"/>
+    </identifier>
+  </account>
+  <hospitalization>
+    <admitSource>
+      <coding>
+        <system value="http://fhir.de/CodeSystem/dgkev/Aufnahmeanlass"/>
+        <code value="E"/>
+        <display value="Einweisung durch einen Arzt"/>
+      </coding>
+    </admitSource>
+  </hospitalization>
+  <location>
+    <location>
+      <reference value="Location/Location-Room-Read-Example"/>
+      <identifier>
+        <system value="https://test.krankenhaus.de/fhir/sid/zimmerId"/>
+        <value value="Z001"/>
+      </identifier>
+      <display value="Z001"/>
+    </location>
+    <status value="active"/>
+    <physicalType>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/location-physical-type"/>
+        <code value="ro"/>
+        <display value="Room"/>
+      </coding>
+    </physicalType>
+  </location>
+  <serviceProvider>
+    <reference value="Organization/Organization-Read-Parent-Example"/>
+    <identifier>
+      <system value="https://gematik.de/fhir/sid/telematik-id"/>
+      <value value="9876543210"/>
+    </identifier>
+    <display value="Hospital"/>
+  </serviceProvider>
+</Encounter>
