@@ -17,6 +17,7 @@
   :pathname "test"
   :serial t
   :components ((:file "package")
-               (:file "main"))
+               (:file "main")
+               (:file "corpus"))
   :perform (test-op (op c)
              (uiop:symbol-call '#:exsimd/test '#:run-tests)))

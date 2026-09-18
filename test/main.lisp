@@ -5,7 +5,9 @@
 (defsuite* (exsimd-tests :in root-suite))
 
 (defun run-tests ()
-  (let ((result (exsimd-tests)))
-    (when (plusp (hu.dwim.stefil::failure-count-of result))
+  (let ((result (let ((hu.dwim.stefil::*debug-on-assertion-failure* nil)
+                      (hu.dwim.stefil::*debug-on-unexpected-error* nil))
+                  (exsimd-tests))))
+    (when (plusp (length (hu.dwim.stefil::failure-descriptions-of result)))
       (error "exsimd test suite failed: ~a" result))
     result))
