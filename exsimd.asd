@@ -8,7 +8,9 @@
   :depends-on ("jaysimd")
   :pathname "src"
   :serial t
-  :components ((:file "package"))
+  :components ((:file "package")
+               (:file "model-r4")
+               (:file "model"))
   :in-order-to ((test-op (test-op "exsimd/test"))))
 
 (defsystem "exsimd/test"
@@ -18,6 +20,7 @@
   :serial t
   :components ((:file "package")
                (:file "main")
-               (:file "corpus"))
+               (:file "corpus")
+               (:file "model"))
   :perform (test-op (op c)
              (uiop:symbol-call '#:exsimd/test '#:run-tests)))

@@ -2,4 +2,17 @@
 
 (defpackage #:exsimd
   (:use #:cl)
-  (:export))
+  (:export
+   ;; model.lisp - the generated FHIR R4 element table
+   #:model-path
+   #:model-path-name
+   #:model-path-resource-p
+   #:model-path-rows
+   #:model-path-count
+   #:model-row
+   #:model-row-member
+   #:model-row-kind
+   #:model-row-type
+   #:model-row-ordinal
+   #:model-row-repeats
+   #:model-row-count))
