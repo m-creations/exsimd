@@ -15,4 +15,13 @@
    #:model-row-type
    #:model-row-ordinal
    #:model-row-repeats
-   #:model-row-count))
+   #:model-row-count
+   ;; writer.lisp - JSON document to FHIR XML
+   #:write-xml
+   #:write-error
+   #:write-error-path
+   #:unknown-member
+   #:unknown-member-name
+   #:unknown-type
+   #:unsupported
+   #:unsupported-detail))

@@ -10,17 +10,19 @@
   :serial t
   :components ((:file "package")
                (:file "model-r4")
-               (:file "model"))
+               (:file "model")
+               (:file "writer"))
   :in-order-to ((test-op (test-op "exsimd/test"))))
 
 (defsystem "exsimd/test"
   :description "Test suite for exsimd."
-  :depends-on ("exsimd" "hu.dwim.stefil")
+  :depends-on ("exsimd" "hu.dwim.stefil" "sb-posix")
   :pathname "test"
   :serial t
   :components ((:file "package")
                (:file "main")
                (:file "corpus")
-               (:file "model"))
+               (:file "model")
+               (:file "writer"))
   :perform (test-op (op c)
              (uiop:symbol-call '#:exsimd/test '#:run-tests)))
