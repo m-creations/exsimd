@@ -24,4 +24,12 @@
    #:unknown-member-name
    #:unknown-type
    #:unsupported
-   #:unsupported-detail))
+   #:unsupported-detail
+   ;; parser.lisp - FHIR XML to the jaysimd tape
+   #:parse-xml
+   #:xml-error
+   #:xml-error-position
+   #:xml-error-detail
+   #:unknown-element
+   #:unknown-element-path
+   #:unknown-element-name))

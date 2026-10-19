@@ -11,7 +11,8 @@
   :components ((:file "package")
                (:file "model-r4")
                (:file "model")
-               (:file "writer"))
+               (:file "writer")
+               (:file "parser"))
   :in-order-to ((test-op (test-op "exsimd/test"))))
 
 (defsystem "exsimd/test"
@@ -23,6 +24,7 @@
                (:file "main")
                (:file "corpus")
                (:file "model")
-               (:file "writer"))
+               (:file "writer")
+               (:file "parser"))
   :perform (test-op (op c)
              (uiop:symbol-call '#:exsimd/test '#:run-tests)))
