@@ -33,3 +33,10 @@ path = "test/data/gold/manifest.tsv"
 precedence = "override"
 SPDX-FileCopyrightText = "2026 m-creations GmbH"
 SPDX-License-Identifier = "AGPL-3.0-or-later"
+
+# NOTICE quotes the copyright of third-party material; it is not its own
+[[annotations]]
+path = "NOTICE"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 m-creations GmbH"
+SPDX-License-Identifier = "AGPL-3.0-or-later"
