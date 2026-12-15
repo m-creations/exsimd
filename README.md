@@ -34,10 +34,18 @@ validator makes of them. `script/fetch-corpus.sh` fetches the full
 example set of FHIR R4 for the larger checks; `script/make-gold.sh`
 makes the conversions again.
 
+## Contributions
+
+See [CONTRIBUTING.org](./CONTRIBUTING.org).
+
 ## Licence
 
-GNU Affero General Public License, version 3 or later; see `LICENCE`
-and `NOTICE`. m-creations GmbH also offers the library under
-commercial licences.
+The software in this project is published under [GNU Affero General Public License, version 3 or later](./LICENSES/AGPL-3.0-or-later.txt). m-creations GmbH also offers the library under commercial licences.
 
-Contributions: see `CONTRIBUTING.org`.
+Third-party material in this project keeps its own licence; see `NOTICE`.
+
+We use the [REUSE specification](https://reuse.software/) to specify the licence of each file.
+
+SPDX-License-Identifier: AGPL-3.0-or-later
+
+SPDX-FileCopyrightText: © 2026 m-creations GmbH

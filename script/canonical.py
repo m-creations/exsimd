@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: © 2026 m-creations GmbH
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
 """Canonicalise FHIR R4 XML and JSON, and report the differences between two
 files of the same format, or between every same-named pair in two directories.
 

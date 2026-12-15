@@ -1,0 +1,35 @@
+# SPDX-FileCopyrightText: © 2026 m-creations GmbH
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+# Files that cannot carry a header. The third-party material is
+# described in NOTICE.
+version = 1
+
+# Element table of HL7 FHIR R4, generated from hl7.fhir.r4.core 4.0.1
+[[annotations]]
+path = "src/model-r4.lisp"
+precedence = "override"
+SPDX-FileCopyrightText = "HL7 International"
+SPDX-License-Identifier = "CC0-1.0"
+
+# Examples of HL7 FHIR R4 and of US Core 6.1.0, and their conversions
+[[annotations]]
+path = ["test/data/corpus/spec/**", "test/data/corpus/uscore/**", "test/data/gold/spec/**", "test/data/gold/uscore/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "HL7 International"
+SPDX-License-Identifier = "CC0-1.0"
+
+# ISiK resources, after the ISiK test suite and basis module of gematik,
+# and their conversions
+[[annotations]]
+path = ["test/data/corpus/isik/**", "test/data/gold/isik/**"]
+precedence = "override"
+SPDX-FileCopyrightText = ["2025-2026 gematik GmbH", "2026 m-creations GmbH"]
+SPDX-License-Identifier = "Apache-2.0"
+
+# The manifest of the gold standard, written by script/make-gold.sh
+[[annotations]]
+path = "test/data/gold/manifest.tsv"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 m-creations GmbH"
+SPDX-License-Identifier = "AGPL-3.0-or-later"

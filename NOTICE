@@ -2,8 +2,8 @@ exsimd
 Copyright 2026 m-creations GmbH
 
 exsimd is published under the GNU Affero General Public License,
-version 3 or later; its text is in LICENCE. m-creations GmbH also
-offers it under commercial licences.
+version 3 or later; its text is in LICENSES/AGPL-3.0-or-later.txt.
+m-creations GmbH also offers it under commercial licences.
 
 This product includes the following third-party material:
 
@@ -11,7 +11,7 @@ This product includes the following third-party material:
   script/generate-model.lisp from the package hl7.fhir.r4.core 4.0.1,
   https://packages.fhir.org.
   Creative Commons "No Rights Reserved" (CC0), see
-  https://hl7.org/fhir/R4/license.html; text in LICENCES/CC0-1.0.txt.
+  https://hl7.org/fhir/R4/license.html; text in LICENSES/CC0-1.0.txt.
 
 - Example resources of HL7 FHIR release 4 in both published forms, in
   test/data/corpus/spec/, from https://hl7.org/fhir/R4/, unmodified.
@@ -29,10 +29,17 @@ This product includes the following third-party material:
   https://github.com/gematik/spec-ISiK-Basismodul (package
   de.gematik.isik 5.1.3).
   Copyright 2025-2026 gematik GmbH.
-  Apache License 2.0; its text is in LICENCES/Apache-2.0.txt.
+  Apache License 2.0; its text is in LICENSES/Apache-2.0.txt.
 
 The files in test/data/gold/ are the conversions of this corpus to the
 other form, made by script/make-gold.sh with the HL7 FHIR validator,
 https://github.com/hapifhir/org.hl7.fhir.core (Apache License 2.0).
 The validator is fetched by script/fetch-corpus.sh and is not
 redistributed.
+
+The copyright and licence of every file are stated in the file itself
+or in REUSE.toml, following the REUSE specification.
+
+SPDX-License-Identifier: AGPL-3.0-or-later
+
+SPDX-FileCopyrightText: © 2026 m-creations GmbH

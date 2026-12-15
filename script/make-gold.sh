@@ -1,4 +1,7 @@
 #!/bin/bash
+# SPDX-FileCopyrightText: © 2026 m-creations GmbH
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
 # Regenerate test/data/gold/ from the committed corpus with the HL7
 # validator, then write the manifest. Needs tools/validator_cli.jar
 # (script/fetch-corpus.sh) and a Java 17 runtime in $JAVA.

@@ -1,4 +1,7 @@
 #!/bin/bash
+# SPDX-FileCopyrightText: © 2026 m-creations GmbH
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
 # Fetches the full FHIR R4 example set in both published forms and the
 # HL7 validator jar, into directories git ignores.
 set -euo pipefail
